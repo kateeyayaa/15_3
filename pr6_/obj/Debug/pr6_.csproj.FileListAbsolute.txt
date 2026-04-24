@@ -1,0 +1,10 @@
+C:\Users\305-6\Desktop\pr15\pr6_\bin\Debug\pr6_.exe.config
+C:\Users\305-6\Desktop\pr15\pr6_\bin\Debug\pr6_.exe
+C:\Users\305-6\Desktop\pr15\pr6_\bin\Debug\pr6_.pdb
+C:\Users\305-6\Desktop\pr15\pr6_\obj\Debug\pr6_.csproj.AssemblyReference.cache
+C:\Users\305-6\Desktop\pr15\pr6_\obj\Debug\pr6_.Form1.resources
+C:\Users\305-6\Desktop\pr15\pr6_\obj\Debug\pr6_.Properties.Resources.resources
+C:\Users\305-6\Desktop\pr15\pr6_\obj\Debug\pr6_.csproj.GenerateResource.cache
+C:\Users\305-6\Desktop\pr15\pr6_\obj\Debug\pr6_.csproj.CoreCompileInputs.cache
+C:\Users\305-6\Desktop\pr15\pr6_\obj\Debug\pr6_.exe
+C:\Users\305-6\Desktop\pr15\pr6_\obj\Debug\pr6_.pdb

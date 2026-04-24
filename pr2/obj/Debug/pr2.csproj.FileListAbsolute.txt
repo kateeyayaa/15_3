@@ -1,0 +1,7 @@
+C:\Users\305-6\Desktop\pr15\pr2\bin\Debug\pr2.exe.config
+C:\Users\305-6\Desktop\pr15\pr2\bin\Debug\pr2.exe
+C:\Users\305-6\Desktop\pr15\pr2\bin\Debug\pr2.pdb
+C:\Users\305-6\Desktop\pr15\pr2\obj\Debug\pr2.csproj.AssemblyReference.cache
+C:\Users\305-6\Desktop\pr15\pr2\obj\Debug\pr2.csproj.CoreCompileInputs.cache
+C:\Users\305-6\Desktop\pr15\pr2\obj\Debug\pr2.exe
+C:\Users\305-6\Desktop\pr15\pr2\obj\Debug\pr2.pdb
